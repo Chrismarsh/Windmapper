@@ -9,6 +9,7 @@ import numpy as np
 from mpi4py import MPI
 from osgeo import gdal
 
+gdal.UseExceptions()
 
 def str2bool(s: str) -> bool:
     if s.lower() == 'true':
